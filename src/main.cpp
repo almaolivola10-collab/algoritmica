@@ -1,4 +1,12 @@
-
+/*
+============================================================
+Materia: Laboratorio de Programacion (LPR) - 5to Año
+Institucion: E.E.S.T. N° 1 - Vicente Lopez
+Archivo: src/main.cpp
+Actividad 9: algoritmica 
+Persistencia e historial de partidas
+============================================================
+*/
 #include <iostream>
 #include <string>
 using namespace std;
